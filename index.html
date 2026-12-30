@@ -1,0 +1,97 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ROYAL FLUSH — Free Fire Esports Team</title><meta name="description" content="ROYAL FLUSH, tim esports Free Fire. Roster, jadwal, klasemen, dan prestasi.">
+<link rel="icon" href="logo.jpg">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:#050505;color:#f5f5f5;font-family:Arial,Helvetica,sans-serif}
+:root{--red:#c8102e;--dark:#0d0d0f;--line:#26262b;--mut:#a7a7ad}
+nav{position:fixed;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:rgba(5,5,5,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:9}
+nav b{letter-spacing:3px}nav b span{color:var(--red)}nav a{color:#ddd;text-decoration:none;margin-left:22px;font-size:14px;letter-spacing:1px}nav a:hover{color:var(--red)}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:110px 20px 60px;background:linear-gradient(180deg,rgba(5,5,5,.05) 55%,#050505 98%),url('hero-banner.webp') center/cover no-repeat}
+.hero img{width:min(430px,82vw);mix-blend-mode:screen}
+.hero p{color:var(--mut);letter-spacing:4px;text-transform:uppercase;font-size:13px;margin:8px 0 26px}
+.btn{display:inline-block;background:var(--red);color:#fff;padding:14px 34px;font-weight:bold;letter-spacing:2px;text-decoration:none;transform:skewX(-8deg)}
+.btn.ghost{background:transparent;border:1px solid #555;margin-left:12px}
+section{padding:84px 5vw;max-width:1180px;margin:auto}
+h2{font-size:clamp(30px,5vw,46px);letter-spacing:3px;text-transform:uppercase}h2 span{color:var(--red)}
+.sub{color:var(--mut);margin:10px 0 36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:linear-gradient(160deg,#141417,#0a0a0c);border:1px solid var(--line);border-top:3px solid var(--red);padding:26px;position:relative;overflow:hidden}
+.card:before{content:"♠";position:absolute;right:8px;top:-18px;font-size:92px;color:rgba(255,255,255,.045)}
+.card .role{color:var(--red);font-size:12px;letter-spacing:3px;font-weight:bold}
+.card h3{font-size:30px;letter-spacing:2px;margin:10px 0 6px}
+.card p{color:var(--mut);font-size:14px;line-height:1.6}
+.card.founder{border-color:var(--red);background:linear-gradient(160deg,#2a0a10,#0a0a0c)}
+table{width:100%;border-collapse:collapse;background:var(--dark)}th,td{padding:15px;text-align:left;border-bottom:1px solid var(--line)}
+th{color:var(--red);letter-spacing:2px;font-size:12px}.empty{color:var(--mut);text-align:center;padding:34px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.panel{background:var(--dark);border:1px solid var(--line);padding:28px}.panel h3{letter-spacing:2px;margin-bottom:12px}.panel p{color:var(--mut);line-height:1.7}
+footer{border-top:1px solid var(--line);padding:38px 5vw;text-align:center;color:#d8d8dc;background:#050505}footer b{color:#fff;letter-spacing:3px}
+@media(max-width:640px){nav a{display:none}nav a:last-child{display:inline}}
+
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:14px 0;background:#0a0a0c}
+.marquee div{white-space:nowrap;font-weight:bold;letter-spacing:4px;animation:slide 22s linear infinite}
+.marquee span{color:var(--red);margin:0 18px}@keyframes slide{to{transform:translateX(-50%)}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;text-align:center}
+.stats b{font-size:52px;color:var(--red);display:block}.stats span{color:var(--mut);letter-spacing:2px;font-size:12px}
+.hero img{animation:pulse 3.2s ease-in-out infinite}@keyframes pulse{0%,100%{filter:drop-shadow(0 0 6px rgba(200,16,46,.25))}50%{filter:drop-shadow(0 0 34px rgba(200,16,46,.65))}}
+.card{transition:.25s}.card:hover{transform:translateY(-6px);border-color:var(--red)}
+.about{font-size:19px;line-height:1.85;color:#d8d8dc;max-width:820px}.about b{color:#fff}
+.suits{display:flex;gap:14px;justify-content:center;font-size:30px;margin-top:26px}.suits i{font-style:normal;animation:float 2.6s ease-in-out infinite}.suits i:nth-child(2){color:var(--red);animation-delay:.4s}.suits i:nth-child(3){animation-delay:.8s}.suits i:nth-child(4){color:var(--red);animation-delay:1.2s}
+@keyframes float{50%{transform:translateY(-10px)}}
+
+.pcard{background:#0a0a0c;border:2px solid #3a3a40;border-radius:14px;overflow:hidden;transition:.25s}
+.pcard:hover{transform:translateY(-6px);border-color:var(--red);box-shadow:0 14px 34px rgba(200,16,46,.35)}
+.pcard .ph{aspect-ratio:3/4;background:radial-gradient(300px 200px at 50% 20%,rgba(200,16,46,.5),transparent),linear-gradient(160deg,#3a0a10,#12060a);display:flex;align-items:center;justify-content:center;font-size:96px;color:rgba(255,255,255,.16)}
+.pcard img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 18%;display:block}
+.pcard .roles{background:#050505;display:flex;justify-content:center;gap:14px;padding:12px;font-size:20px;border-top:1px solid var(--line)}
+.pcard .roles b{color:var(--red);font-size:13px;letter-spacing:3px;align-self:center}
+.pcard .name{background:linear-gradient(90deg,#1a1a1e,#2b0a0f,#1a1a1e);color:#ffffff;border-top:2px solid var(--red);text-align:center;font-weight:900;letter-spacing:3px;font-size:22px;padding:12px;clip-path:polygon(4% 0,96% 0,100% 100%,0 100%)}
+
+section h2{position:relative;padding-bottom:16px}section h2:after{content:"";position:absolute;left:0;bottom:0;width:84px;height:4px;background:var(--red)}
+section:nth-of-type(even){background:linear-gradient(180deg,transparent,rgba(200,16,46,.045),transparent)}
+
+.panel,.panel h3,.panel p{color:#f5f5f5}.panel p{color:#d8d8dc}
+section h2,section h3,td,th{color:#f5f5f5}th{color:var(--red)}
+</style></head><body>
+<nav><b>ROYAL <span>FLUSH</span></b><div><a href="#tentang">TENTANG</a><a href="#roster">ROSTER</a><a href="#jadwal">JADWAL</a><a href="#klasemen">KLASEMEN</a><a href="#sponsor">SPONSOR</a></div></nav>
+<header class="hero" style="justify-content:flex-end"><img src="logo.jpg" alt="Logo ROYAL FLUSH" style="display:none"><p>Play Smart. Strike Hard. Rule All.</p>
+<div class="suits"><i>♠</i><i>♥</i><i>♣</i><i>♦</i></div><br><div><a class="btn" href="#roster">LIHAT ROSTER</a><a class="btn ghost" href="#scrim">AJAK SCRIM</a><a class="btn ghost" href="https://www.instagram.com/royalflushtm" target="_blank" rel="noopener">INSTAGRAM</a></div></header>
+
+<div class="marquee"><div>ROYAL FLUSH<span>♠</span>BOOYAH<span>♥</span>ALL IN<span>♣</span>FREE FIRE<span>♦</span>ROYAL FLUSH<span>♠</span>BOOYAH<span>♥</span>ALL IN<span>♣</span>FREE FIRE<span>♦</span></div></div>
+<section id="tentang"><h2>Tentang <span>Kami</span></h2><p class="sub"></p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:34px;align-items:center"><img src="hero-banner.webp" alt="Karakter Free Fire" style="width:100%;border:1px solid var(--line);border-top:3px solid var(--red)"><p class="about"><b>ROYAL FLUSH</b> adalah tim esports Free Fire yang dibangun dengan semangat kompetisi, kerja sama, dan mentalitas juara. Kami percaya bahwa kemenangan bukan sekadar keberuntungan, melainkan hasil dari strategi, disiplin, keberanian, dan kekompakan tim.<br><br>Dengan ambisi untuk mendominasi setiap pertandingan, ROYAL FLUSH hadir bukan hanya untuk bermain, tetapi untuk membuktikan kualitas dan meninggalkan jejak di dunia esports.<br><br><b style="color:var(--red);letter-spacing:2px">PLAY SMART. STRIKE HARD. RULE ALL.</b><br><span style="letter-spacing:3px;font-size:14px">FREE FIRE ESPORTS TEAM &nbsp;♛ RFL ♠</span><br><i>Not here to gamble. Here to dominate.</i></p></div></section>
+<section style="padding-top:0"><div class="stats">
+<div><b>7</b><span>PEMAIN</span></div><div><b>4</b><span>RUSHER</span></div><div><b>1</b><span>SNIPER</span></div><div><b>1</b><span>SUPPORT</span></div><div><b>♠</b><span>ALL IN</span></div>
+</div></section>
+<section id="roster"><h2>The <span>Roster</span></h2><p class="sub">Tujuh kartu, satu tangan. Royal Flush.</p><div class="grid" id="players"></div></section>
+
+<section id="jadwal"><h2>Jadwal <span>Match</span></h2><p class="sub">Scrim dan turnamen berikutnya.</p>
+<table><tr><th>TANGGAL</th><th>EVENT</th><th>LAWAN / ROOM</th><th>STATUS</th></tr>
+<tr><td colspan="4" class="empty">Belum ada jadwal — update menyusul.</td></tr></table></section>
+
+<section id="klasemen"><h2>Klasemen <span>Terakhir</span></h2><p class="sub">Hasil turnamen terakhir ROYAL FLUSH.</p>
+<table><tr><th>#</th><th>TIM</th><th>POINT RANK</th><th>KILL</th><th>TOTAL</th></tr>
+<tr><td colspan="5" class="empty">Belum ada hasil — musim baru, tangan baru.</td></tr></table></section>
+
+<section><div class="two">
+<div class="panel"><h3>♠ TROPHY ROOM</h3><p>Prestasi dan gelar ROYAL FLUSH akan dipajang di sini. Target pertama: Booyah di turnamen berikutnya.</p></div><div class="panel" id="scrim"><h3>⚔ AJAK SCRIM / SPARRING</h3><p>ROYAL FLUSH membuka jadwal scrim dan sparring untuk latihan bareng. Kirim nama tim, jadwal yang diinginkan, dan format match lewat Instagram <b>@royalflushtm</b> — kami balas dengan slot yang tersedia.<br><br><a href="https://www.instagram.com/royalflushtm" target="_blank" rel="noopener" style="color:var(--red);font-weight:bold;text-decoration:none;letter-spacing:1px">HUBUNGI VIA INSTAGRAM →</a></p></div>
+
+</div></section>
+<section id="sponsor"><h2>Sponsor <span>&amp; Partnership</span></h2><p class="sub">Dukung perjalanan ROYAL FLUSH.</p>
+<div class="two">
+<div class="panel"><h3>🤝 JADI SPONSOR</h3><p>Brand kamu tampil di jersey, banner, dan seluruh konten ROYAL FLUSH — website, Instagram, dan setiap turnamen yang kami ikuti. Paket sponsorship bisa disesuaikan: logo, shoutout, hingga kolaborasi konten.</p></div>
+<div class="panel"><h3>♛ HUBUNGI KAMI</h3><p>Untuk penawaran sponsor dan partnership, hubungi founder lewat Instagram <b>@royalflushtm</b>.<br><br><a href="https://www.instagram.com/royalflushtm" target="_blank" rel="noopener" style="color:var(--red);font-weight:bold;text-decoration:none;letter-spacing:1px">HUBUNGI VIA INSTAGRAM →</a></p></div>
+</div></section>
+<footer><b style="color:#ffffff">ROYAL FLUSH</b><br><br>♛ RFL ♠ — Not here to gamble. Here to dominate.<br><br><a href="https://www.instagram.com/royalflushtm" target="_blank" rel="noopener" style="color:#c8102e;text-decoration:none;font-weight:bold;letter-spacing:1px">@royalflushtm</a></footer>
+<script>
+const players=[
+["RAVEN","BOMBER","Founder / CEO. Yang pegang kartu, yang tentukan taruhan.",true],
+["HARUN","RUSHER","Masuk pertama, keluar terakhir.",false],
+["PUTRA","RUSHER","Tekanan tanpa henti di garis depan.",false],
+["ARFNLM","RUSHER","Cepat, agresif, susah ditebak.",false],
+["SAKJI","SNIPER","Satu tembakan, satu cerita selesai.",false],
+["VENT","RUSHER","Flank tajam dari sisi yang tak dijaga.",false],
+["DEKU","SUPPORT","Tulang punggung tim di setiap rotasi.",false]];
+const icons={'BOMBER':'✸','RUSHER':'⚔','SNIPER':'◎','SUPPORT':'✚'};
+document.getElementById('players').innerHTML=players.map(p=>
+`<article class="pcard">${['RAVEN','ARFNLM','DEKU','HARUN','VENT','SAKJI','PUTRA'].includes(p[0])?`<img src="player-${p[0].toLowerCase()}.jpg" alt="${p[0]}">`:'<div class="ph">♠</div>'}<div class="roles"><span>${icons[p[1]]||'♠'}</span><b>${p[1]}${p[3]?' · FOUNDER/CEO':''}</b><span>${icons[p[1]]||'♠'}</span></div><div class="name">${p[0]}</div></article>`).join('');
+</script></body></html>
